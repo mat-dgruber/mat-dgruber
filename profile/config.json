@@ -1,0 +1,124 @@
+{
+  "username": "mat-dgruber",
+  "headerName": "MATHEUS",
+  "headerNames": ["MATHEUS", "GRUBER"],
+  "role": "Engenheiro de Software Pleno • IA Aplicada & Compiladores",
+  "location": "Tatuí, SP — Brasil",
+  "avatarPath": "profile/avatar-prepped.png",
+  "about": [
+    {
+      "message": "feat(ai): adaptando OpenClaude v2.0 com protocolo MCP e LLMs locais",
+      "date": "Hoje"
+    },
+    {
+      "message": "perf(harpia): evoluindo compilador AST e runtime reativo em Go",
+      "date": "Esta semana"
+    },
+    {
+      "message": "chore(career): Engenheiro de Software Pleno na CPB & Pós em IA",
+      "date": "Fev 2026"
+    },
+    {
+      "message": "init(dev): início da jornada em TI, sistemas e bancos de dados",
+      "date": "Jan 2023"
+    }
+  ],
+  "stack": [
+    { "name": "Go", "slug": "go" },
+    { "name": "TypeScript", "slug": "typescript" },
+    { "name": "Python", "slug": "python" },
+    { "name": "Swift", "slug": "swift" },
+    { "name": "Angular", "slug": "angular" },
+    { "name": "React", "slug": "react" },
+    { "name": "Next.js", "slug": "nextdotjs" },
+    { "name": "Tailwind", "slug": "tailwindcss" },
+    { "name": "FastAPI", "slug": "fastapi" },
+    { "name": "Node.js", "slug": "nodedotjs" },
+    { "name": "PostgreSQL", "slug": "postgresql" },
+    { "name": "Redis", "slug": "redis" },
+    { "name": "Docker", "slug": "docker" },
+    { "name": "GCP", "slug": "googlecloud" },
+    { "name": "AWS", "slug": "amazonwebservices" },
+    { "name": "Actions", "slug": "githubactions" }
+  ],
+  "projects": [
+    {
+      "name": "openclaude",
+      "url": "https://github.com/mat-dgruber/openclaude",
+      "description": "CLI open-source multi-modelo (200+ LLMs) com suporte a MCP e automação.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "tags": ["AI Agents", "MCP", "CLI"]
+    },
+    {
+      "name": "Harpia",
+      "url": "https://github.com/mat-dgruber/Harpia",
+      "description": "Linguagem de programação reativa full stack com sintaxe PT-BR em Go.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "tags": ["Compiler", "AST", "Reactive"]
+    },
+    {
+      "name": "Lamed",
+      "url": "https://github.com/mat-dgruber/Lamed",
+      "description": "Plataforma educacional enterprise com ingestão de mídia e pacotes offline.",
+      "language": "Python",
+      "languageColor": "#3776AB",
+      "tags": ["FastAPI", "Angular", "Offline"]
+    },
+    {
+      "name": "CCAT-monFinTrack",
+      "url": "https://github.com/mat-dgruber/CCAT-monFinTrack",
+      "description": "Sistema de gestão financeira reativo para acompanhamento e controle.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "tags": ["Angular", "FinTech", "REST"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Portfólio",
+      "slug": "firefox",
+      "url": "https://monportfolio-dgruber.web.app"
+    },
+    {
+      "label": "GitHub",
+      "slug": "github",
+      "url": "https://github.com/mat-dgruber"
+    },
+    {
+      "label": "Instagram",
+      "slug": "instagram",
+      "url": "https://instagram.com/matdgruber.dev"
+    },
+    {
+      "label": "E-mail",
+      "slug": "gmail",
+      "url": "mailto:matheus.gruber123@gmail.com"
+    }
+  ],
+  "colors": {
+    "light": {
+      "bg": "#F4F8F9",
+      "surface": "#FFFFFF",
+      "border": "#CFE0E4",
+      "text": "#0E171B",
+      "muted": "#52656B",
+      "accent": "#2E8690",
+      "accentSecondary": "#D97925",
+      "squares": ["#E4EEF0", "#B5DFE4", "#6FC3CD", "#3FA2AD", "#1D6972"],
+      "avatarShades": ["#E4EEF0", "#D3EAEE", "#BAE0E5", "#99D2D9", "#73C2CC", "#4CAEB9", "#35929D", "#23717A", "#154D54", "#0B292E"]
+    },
+    "dark": {
+      "bg": "#0A0C0E",
+      "surface": "#101317",
+      "border": "#232A31",
+      "text": "#EDE7DC",
+      "muted": "#8B989E",
+      "accent": "#3FA2AD",
+      "accentSecondary": "#E8913C",
+      "squares": ["#141A1F", "#1B3B42", "#265E68", "#3FA2AD", "#67D2DE"],
+      "avatarShades": ["#141A1F", "#172A30", "#1C3A42", "#234D56", "#2B646E", "#36808B", "#3FA2AD", "#5BBCC7", "#83D6DF", "#B8EEF3"]
+    }
+  }
+}

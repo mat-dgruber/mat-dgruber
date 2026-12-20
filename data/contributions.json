@@ -1,12 +1,7 @@
 {
   "username": "mat-dgruber",
-  "total_contributions": 8449,
+  "total_contributions": 8451,
   "days": [
-    {
-      "date": "2025-12-14",
-      "count": 4,
-      "level": 1
-    },
     {
       "date": "2025-12-21",
       "count": 0,
@@ -268,8 +263,8 @@
       "level": 1
     },
     {
-      "date": "2025-12-15",
-      "count": 12,
+      "date": "2026-12-20",
+      "count": 1,
       "level": 1
     },
     {
@@ -533,11 +528,6 @@
       "level": 3
     },
     {
-      "date": "2025-12-16",
-      "count": 2,
-      "level": 1
-    },
-    {
       "date": "2025-12-23",
       "count": 3,
       "level": 1
@@ -796,11 +786,6 @@
       "date": "2026-12-15",
       "count": 58,
       "level": 2
-    },
-    {
-      "date": "2025-12-17",
-      "count": 0,
-      "level": 0
     },
     {
       "date": "2025-12-24",
@@ -1063,11 +1048,6 @@
       "level": 2
     },
     {
-      "date": "2025-12-18",
-      "count": 0,
-      "level": 0
-    },
-    {
       "date": "2025-12-25",
       "count": 2,
       "level": 1
@@ -1326,11 +1306,6 @@
       "date": "2026-12-17",
       "count": 86,
       "level": 3
-    },
-    {
-      "date": "2025-12-19",
-      "count": 0,
-      "level": 0
     },
     {
       "date": "2025-12-26",
@@ -1593,11 +1568,6 @@
       "level": 2
     },
     {
-      "date": "2025-12-20",
-      "count": 0,
-      "level": 0
-    },
-    {
       "date": "2025-12-27",
       "count": 0,
       "level": 0
@@ -1854,7 +1824,7 @@
     },
     {
       "date": "2026-12-19",
-      "count": 1,
+      "count": 2,
       "level": 1
     }
   ]

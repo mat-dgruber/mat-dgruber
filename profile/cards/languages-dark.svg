@@ -52,7 +52,7 @@
       <g style="animation:fadeCycle 12s 0.20s infinite both">
         <rect x="304" y="79" width="12" height="12" rx="3" fill="#e34c26"/>
         <text x="326" y="90" font-size="14" font-weight="700" class="txt">HTML</text>
-        <text x="590" y="90" text-anchor="end" font-size="14" font-weight="400" class="muted">39.9%</text>
+        <text x="590" y="90" text-anchor="end" font-size="14" font-weight="400" class="muted">39.8%</text>
       </g>
     
       <g style="animation:fadeCycle 12s 0.30s infinite both">
@@ -64,13 +64,13 @@
       <g style="animation:fadeCycle 12s 0.40s infinite both">
         <rect x="304" y="155" width="12" height="12" rx="3" fill="#3178c6"/>
         <text x="326" y="166" font-size="14" font-weight="700" class="txt">TypeScript</text>
-        <text x="590" y="166" text-anchor="end" font-size="14" font-weight="400" class="muted">18.5%</text>
+        <text x="590" y="166" text-anchor="end" font-size="14" font-weight="400" class="muted">18.6%</text>
       </g>
     
       <g style="animation:fadeCycle 12s 0.50s infinite both">
         <rect x="304" y="193" width="12" height="12" rx="3" fill="#3572A5"/>
         <text x="326" y="204" font-size="14" font-weight="700" class="txt">Python</text>
-        <text x="590" y="204" text-anchor="end" font-size="14" font-weight="400" class="muted">10.8%</text>
+        <text x="590" y="204" text-anchor="end" font-size="14" font-weight="400" class="muted">10.9%</text>
       </g>
     
       <g style="animation:fadeCycle 12s 0.60s infinite both">
